@@ -4,7 +4,9 @@ _installdir=$(dirname $_bindir)
 _pydir="$_installdir/ideal"
 
 if [ -z "$VIRTUAL_ENV" ] ; then
-    source $_installdir/venv/bin/activate
+    #source $_installdir/venv/bin/activate
+    source /opt/share/Shortcuts/source_gateRTion_dev.sh
+    #source /opt/share/Shortcuts/source_gate10_dev.sh
 fi
 
 if [ -z "$PYTHONPATH" ] ; then

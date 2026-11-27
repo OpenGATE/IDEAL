@@ -84,11 +84,9 @@ def run_sim_single_beam(rungate_workdir, cfg_data_obj, beam_name,n_particles = 0
     # calculate primaries to simulate per core
     if stat_unc:
         n_particles = 1e9 # we want to be sure that we don't stop because we reached the max number of primaries
-    n_part_per_core = n_particles if n_threads == 0  else round(n_particles/n_threads)
     #nplan = beam_data_dict['msw_beam']
-    nSim = n_part_per_core  # 328935  # particles to simulate per beam
+    nSim = n_particles  # 328935  # particles to simulate per beam
     print(f'N tot for the simulation: {n_particles}')
-    print(f'N per thread: {n_part_per_core}')
     print(f'{n_threads = }')
     print(f'{stat_unc = }')
     
@@ -257,7 +255,7 @@ def run_sim_single_beam(rungate_workdir, cfg_data_obj, beam_name,n_particles = 0
     ## source
     tps = sim.add_source("TreatmentPlanPBSource",f"beam_{beam_nr}")
     tps.beam_model = beamline
-    tps.n = nSim
+    tps.number_of_primaries = nSim
     tps.beam_data_dict = beam_data_dict
     tps.sorted_spot_generation = False
     tps.particle = ion_type
