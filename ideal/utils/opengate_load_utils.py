@@ -63,18 +63,7 @@ def write_stats_txt_gate_style(stats, filepath):
 # NumberOfPhysicalSteps     =
 # ElapsedTime           = {counts.duration*counts.runs + counts.init} 
 # ElapsedTimeWoInit     = {counts.duration*counts.runs}
-# StartDate             =
-# EndDate               =
-# StartSimulationTime        = 0
-# StopSimulationTime         = 1
-# CurrentSimulationTime      = 8.99658e-06
-# VirtualStartSimulationTime = 0
-# VirtualStopSimulationTime  = 1
-# ElapsedSimulationTime      = 8.99658e-06
-# PPS (Primary per sec)      = {output.pps}
-# TPS (Track per sec)        = {output.tps}
-# SPS (Step per sec)         = {output.sps}
-                """
+"""
         )
         
 if __name__ == '__main__':
