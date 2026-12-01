@@ -19,7 +19,7 @@ if __name__ == '__main__':
     
     beamline_override = None
     ct_protocol = None
-    mc_simulation = idc.ideal_simulation('fava', rp, n_particles=1e6, n_threads=4, n_cores=12, ct_protocol=ct_protocol)#,phantom='air_box')
+    mc_simulation = idc.ideal_simulation('fava', rp, n_particles=1e3, n_threads=4, n_cores=12, ct_protocol=ct_protocol)#,phantom='air_box')
     # other available options: uncertainty,time_limit, n_cores, condor_memory, phantom... see /opt/share?IDEAL-1_1release/bin/ideal_module.py for more
     
     # test dicom conformity
